@@ -6,7 +6,7 @@ import { useGiftStore } from "../../store/useGiftStore";
 import { STAR_MESSAGES } from "../../data";
 import { damp, dampV3, dampE, easeOutBack, setCursor, seededRandom } from "../../utils/anim";
 
-const HOME = { pos: [-0.75, 0.3, 0.25] as const, rot: [0, 0, 0] as const };
+const HOME = { pos: [-0.6, 0.2, 0.3] as const, rot: [0, 0, 0] as const };
 const STAGE = { pos: [0, 1.38, 1.3] as const, rot: [0, 0, 0] as const };
 
 const STAR_COLORS = ["#e8c7cb", "#f5ebdd", "#a8b39a", "#c7a58b", "#eed4d8", "#f7efe2"];
@@ -214,7 +214,7 @@ export function MemoryJar() {
       dampE(outer.current.rotation, target.rot[0], target.rot[1], target.rot[2], 4.2, dt);
       hover.current = damp(hover.current, hovered ? 1 : 0, 8, dt);
       const pop = 0.84 + 0.16 * easeOutBack(reveal.current);
-      outer.current.scale.setScalar(pop * (1 + 0.05 * hover.current));
+      outer.current.scale.setScalar(1.25 * pop * (1 + 0.05 * hover.current));
     }
     if (inner.current) {
       // slow turntable while inspected + gentle sway on hover

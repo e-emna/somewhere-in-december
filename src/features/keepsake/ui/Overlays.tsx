@@ -155,7 +155,8 @@ function LetterPanel() {
   return (
     <div className="absolute inset-x-3 bottom-3 md:inset-x-auto md:right-8 md:top-1/2 md:bottom-auto md:-translate-y-1/2 md:w-[25rem]">
       <Card className="panel-scroll max-h-[60vh] overflow-y-auto px-6 py-6 md:max-h-[80vh]" rotate={-0.6}>
-        <p className="caps text-center text-[#a08b7a]">a quiet night in the middle of December</p>
+        <p className="caps text-center text-[#a08b7a]">a quiet night of December</p>
+        <p className="caps text-center text-[#a08b7a]">(scroll to read)</p>
         <div className="my-3">
           <Sprig />
         </div>
@@ -165,7 +166,7 @@ function LetterPanel() {
             I've wondered more than once how to put it into words, whether I should say it at all, and whether I'd ever gather enough courage to do so. But eventually, I realized that I didn't want to keep not saying it.
           </p>
           <p>
-            I'm no longer afraid of being honest about something that has meant so much to me. So, here I am, finally choosing honesty over hesitation.
+            I'm no longer afraid of being honest about <strong>something that has meant so much to me</strong>. So, here I am, finally choosing honesty over hesitation.
           </p>
           <p>
             I know we've barely spoken. We shared a seat once, exchanged a few words, and crossed paths here and there. It's not as though we have years of memories together. And perhaps that's what makes this feeling a little difficult to explain. Somehow, through all those ordinary moments, you quietly became someone rather special to me.
@@ -174,7 +175,7 @@ function LetterPanel() {
             I still remember a certain rainy day when our eyes met. It was a fleeting moment, probably nothing extraordinary to anyone else. But I remember it, and somehow, little moments like that stayed with me.
           </p>
           <p>
-            Your presence, your kindness, your cheerful nature, your eyes, your politeness, and all the little details that make you who you are. I noticed more than I ever found the words to say.
+            Your presence, the kindness you show, the cheerfulness you bring, your manners, your eyes, <strong>your beautiful smile</strong>. And all the little details that make you who you are. I noticed more than I ever found the words to say.
           </p>
           <p>
             Without knowing it, you became a muse of mine. You inspired me to create things I might never have made otherwise. You found your way into my art, my passing thoughts, and moments when I least expected to think of you. You slowly, quietly became my favorite thought. And all those butterflies? You probably never knew you were the reason behind them.
@@ -192,7 +193,7 @@ function LetterPanel() {
             Not as a question, and not as an expectation. You don't have to say anything back. I don't want you to feel that there's an answer you're supposed to give. I just wanted to let you know, sincerely and without hiding behind my hesitation anymore.
           </p>
           <p>
-            Whatever you feel, I genuinely wish you the best. I hope life is kind to you, that you find happiness in what you pursue, and that many wonderful things find their way to you.
+            Whatever you feel, I genuinely wish you the best. <strong>I hope life is kind to you, that you find happiness in what you pursue, and that many wonderful things find their way to you.</strong>
           </p>
           <p>
             I'm glad I found the courage to tell you this. And I'm glad that you became someone who inspired me to create, to notice little things, and keep a few ordinary moments close.

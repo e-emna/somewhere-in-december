@@ -5,7 +5,7 @@ import { useGiftStore } from "../../store/useGiftStore";
 import { paperTexture, letterPaperTexture } from "../../utils/textures";
 import { damp, dampV3, dampE, easeOutBack, setCursor } from "../../utils/anim";
 
-const HOME = { pos: [-0.6, 0.19, -0.35] as const, rot: [0, -0.13, 0] as const };
+const HOME = { pos: [-0.5, 0.19, -0.6] as const, rot: [0, -0.13, 0] as const };
 const STAGE = { pos: [-0.4, 1.82, 1.3] as const, rot: [Math.PI / 2 - 0.12, 0, 0] as const };
 
 const DESKTOP_CARD_PX = 432;
