@@ -11,7 +11,7 @@ const HINTS: Record<Phase, { main: string; sub?: string } | null> = {
   closed: { main: "The ribbon is tied.", sub: "untie the ribbon" },
   untied: { main: "The ribbon is off.", sub: "lift the lid" },
   opening: null,
-  open: { main: "Four little keepsakes — choose one to open." },
+  open: { main: "Four little keepsakes — tap one to open." },
 };
 
 function Sprig() {
@@ -175,28 +175,25 @@ function LetterPanel() {
             I still remember a certain rainy day when our eyes met. It was a fleeting moment, probably nothing extraordinary to anyone else. But I remember it, and somehow, little moments like that stayed with me.
           </p>
           <p>
-            Your presence, the kindness you show, the cheerfulness you bring, your manners, your eyes, <strong>your beautiful smile</strong>. And all the little details that make you who you are. I noticed more than I ever found the words to say.
+            Your presence, the kindness you show, the cheerfulness you bring, the consideration in the way you treat others, your eyes, <strong>your beautiful smile</strong>. And all the little details that make you who you are. I noticed more than I ever found the words to say.
           </p>
           <p>
             Without knowing it, you became a muse of mine. You inspired me to create things I might never have made otherwise. You found your way into my art, my passing thoughts, and moments when I least expected to think of you. You slowly, quietly became my favorite thought. And all those butterflies? You probably never knew you were the reason behind them.
           </p>
           <p>
-            There are still so many things I don't know about you. I may not know your favorite flowers or your favorite songs, but I'd genuinely like to. I'd be happy to know you beyond the few conversations and passing moments we've shared if life ever gives us the opportunity. 
+            There are still so many things I don't know about you. I may not know your favorite flowers or your favorite songs, but I'd genuinely like to. If life ever gives us the opportunity, I'd love to get to know you beyond the few conversations and passing moments we've shared.
           </p>
           <p>
-            But for now, there's something I simply want you to know
+            And somewhere between those moments, I found myself <strong>falling in love with you.</strong>
           </p>
           <p>
-            I love you.
-          </p>
-          <p>
-            Not as a question, and not as an expectation. You don't have to say anything back. I don't want you to feel that there's an answer you're supposed to give. I just wanted to let you know, sincerely and without hiding behind my hesitation anymore.
+            I simply wanted to let you know, without expecting anything in return, or hiding behind my hesitation anymore.
           </p>
           <p>
             Whatever you feel, I genuinely wish you the best. <strong>I hope life is kind to you, that you find happiness in what you pursue, and that many wonderful things find their way to you.</strong>
           </p>
           <p>
-            I'm glad I found the courage to tell you this. And I'm glad that you became someone who inspired me to create, to notice little things, and keep a few ordinary moments close.
+            I'm glad I found the courage to tell you this. And I'm glad you became someone who inspired me to create, to notice little things, and keep a few ordinary moments close.
           </p>
           <p>Sincerely.</p>
         </div>
@@ -222,7 +219,7 @@ function BouquetCaption() {
       >
         
         <p className="font-hand text-center text-lg leading-snug text-[#41343a] sm:text-xl">
-          Virtual flowers for you. Beyond all the feelings, simply because you deserve them.
+          Virtual flowers for you. Aside from anything, simply because you deserve them.
         </p>
         <button
           onClick={() => useGiftStore.getState().blur()}
