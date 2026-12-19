@@ -160,10 +160,11 @@ function LetterPanel() {
         <div className="my-3">
           <Sprig />
         </div>
-        <div className="font-hand space-y-4 text-[1.2rem] leading-[1.65] text-[#41343a]">
+        <div className="font-hand space-y-4 text-[1.2rem] text-[#41343a]">
+          <p className="my-1">Hi,</p>
           <p>There is something I've wanted to tell you for a while.</p>
           <p>
-            I've wondered more than once how to put it into words, whether I should say it at all, and whether I'd ever gather enough courage to do so. But eventually, I realized that I didn't want to keep not saying it.
+            And I've wondered more than once how to put it into words, whether I should say it at all, and whether I'd ever gather enough courage to do so. But eventually, I realized that I didn't want to keep it unsaid.
           </p>
           <p>
             I'm no longer afraid of being honest about <strong>something that has meant so much to me</strong>. So, here I am, finally choosing honesty over hesitation.
@@ -175,16 +176,16 @@ function LetterPanel() {
             I still remember a certain rainy day when our eyes met. It was a fleeting moment, probably nothing extraordinary to anyone else. But I remember it, and somehow, little moments like that stayed with me.
           </p>
           <p>
-            Your presence, the kindness you show, the cheerfulness you bring, the consideration in the way you treat others, your eyes, <strong>your beautiful smile</strong>. And all the little details that make you who you are. I noticed more than I ever found the words to say.
+            Your presence, the kindness you show, the cheerfulness you bring, the consideration in the way you treat others, your eyes, your beautiful smile. And all the little details that make you who you are. I noticed more than I ever found the words to say.
           </p>
           <p>
             Without knowing it, you became a muse of mine. You inspired me to create things I might never have made otherwise. You found your way into my art, my passing thoughts, and moments when I least expected to think of you. You slowly, quietly became my favorite thought. And all those butterflies? You probably never knew you were the reason behind them.
           </p>
           <p>
-            There are still so many things I don't know about you. I may not know your favorite flowers or your favorite songs, but I'd genuinely like to. If life ever gives us the opportunity, I'd love to get to know you beyond the few conversations and passing moments we've shared.
+            There are still so many things I don't know about you. I may not know your favorite flowers or your favorite songs, but I'd genuinely love to. If life ever gives us the opportunity, I'd want to get to know you beyond the few conversations and passing moments we've shared.
           </p>
           <p>
-            And somewhere between those moments, I found myself <strong>falling in love with you.</strong>
+            So, if I had to put it simply, <strong>I found myself falling in love with you.</strong>
           </p>
           <p>
             I simply wanted to let you know, without expecting anything in return, or hiding behind my hesitation anymore.
@@ -193,7 +194,7 @@ function LetterPanel() {
             Whatever you feel, I genuinely wish you the best. <strong>I hope life is kind to you, that you find happiness in what you pursue, and that many wonderful things find their way to you.</strong>
           </p>
           <p>
-            I'm glad I found the courage to tell you this. And I'm glad you became someone who inspired me to create, to notice little things, and keep a few ordinary moments close.
+            Anyways, I'm glad I was reckless enough to tell you this :) . And I'm glad you became someone who inspired me to create, to notice little things, and keep a few ordinary moments close.
           </p>
           <p>Sincerely.</p>
         </div>
